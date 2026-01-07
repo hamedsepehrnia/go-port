@@ -1,0 +1,15 @@
+[Unit]
+Description=SkyPardaz Portfolio Server
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/portfolio
+ExecStart=/var/www/portfolio/portfolio-server
+Restart=always
+RestartSec=5
+Environment=PORT=8080
+
+[Install]
+WantedBy=multi-user.target

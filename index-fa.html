@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سپهرنوا – طراحی وب و تجربه دیجیتال</title>
+    
+    <meta name="description" content="سپهرنوا راه‌حل‌های نرم‌افزاری نوآورانه‌ای ارائه می‌دهد که کسب‌وکارها و افراد را توانمند می‌سازد.">
+    <meta name="keywords" content="طراحی وب, توسعه وب, سپهرنوا, راه‌حل‌های نرم‌افزاری">
+    <meta name="author" content="سپهرنوا">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0050FF">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sepehrnova – Web Design & Digital Experience">
+    <meta property="og:description" content="sepehrnova delivers innovative software solutions that empower businesses and individuals to reach new heights in technology.">
+    <meta property="og:image" content="/static/img/logo.png">
+    <meta property="og:locale" content="en">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sepehrnova – Web Design & Digital Experience">
+    <meta name="twitter:description" content="sepehrnova delivers innovative software solutions that empower businesses and individuals to reach new heights in technology.">
+    <meta name="twitter:image" content="/static/img/logo.png">
+    
+    <link rel="canonical" href="">
+    <link rel="icon" href="/static/img/logo.png" type="image/png">
+    <link rel="shortcut icon" href="/static/img/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="stylesheet" href="/static/css/styles-fa.css">
+    <style>
+        .portfolio-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        /* Ensure all portfolio images have consistent size */
+        .portfolio-item-inner {
+            position: relative;
+            overflow: hidden;
+        }
+        .portfolio-image {
+            width: 100% !important;
+            height: 100% !important;
+            min-height: 100% !important;
+            object-fit: cover;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+        }
+        .lazy-bg {
+            background-color: rgba(0, 0, 0, 0.06);
+            background-image: none;
+            transition: background-color 0.3s ease-out;
+        }
+        .lazy-bg.lazy-loaded {
+            background-color: transparent;
+        }
+        .lazy-bg.lazy-error {
+            background-color: rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="dark-mode">
+    <!-- Three.js Canvas Container -->
+    <div id="canvas-container"></div>
+    
+    <!-- Cursor Trail (Optional) -->
+    <div class="cursor-trail"></div>
+    <a href="#about" class="page-next-button" id="pageNextButton"></a>
+    
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="/static/img/logo.png" alt="Sepehrnova Logo" class="nav-logo">
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">خانه</a></li>
+                <li><a href="#about" class="nav-link">درباره ما</a></li>
+                <li><a href="#services" class="nav-link">خدمات</a></li>
+                <li><a href="#portfolio" class="nav-link">نمونه کارها</a></li>
+                <li><a href="#contact" class="nav-link">تماس</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode" id="darkModeToggle">
+                    <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <a href="/en" class="nav-link lang-switcher">EN</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">سپهرنوا</h1>
+            <p class="hero-subtitle">نوآورانه، کارآمد، امن</p>
+            <div class="hero-description">
+                <p>سپهرنوا راه‌حل‌های نرم‌افزاری نوآورانه‌ای ارائه می‌دهد که کسب‌وکارها و افراد را توانمند می‌سازد تا به ارتفاعات جدیدی در فناوری دست یابند.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-content about-section-content">
+                <h2 class="section-title">درباره ما</h2>
+                
+                <div class="text-block">
+                    <p>سپهرنوا یک شرکت نرم‌افزاری نوآور است که بر کیفیت، خلاقیت و فناوری پیشرفته تمرکز دارد. ما طیف گسترده‌ای از راه‌حل‌های دیجیتال را برای کمک به رشد کسب‌وکارها و افراد و دستیابی به اهدافشان در دنیای دیجیتال ارائه می‌دهیم.</p>
+                    <p>از طراحی وب‌سایت و توسعه اپلیکیشن گرفته تا اتوماسیون پیشرفته و ساخت ربات‌های هوشمند، ماموریت ما ارائه راه‌حل‌هایی ساده، کاربردی و قدرتمند است.</p>
+                    <p>با سپهرنوا، ایده‌های شما به واقعیت تبدیل می‌شوند و فناوری برای پیشرفت شما کار می‌کند.</p>
+                </div>
+
+                <!-- Team section commented out until photos are ready -->
+                <!--
+                <div class="team-showcase">
+                    <div class="team-showcase-header">
+                        <h3 class="team-showcase-title">Our team</h3>
+                        <p class="team-showcase-subtitle">
+                            Meet the creators shaping every pixel, interaction, and experience at sepehrnova.
+                        </p>
+                    </div>
+
+                    <div class="team-row">
+                        <!-- Team members section - Uncomment when ready to add team photos -->
+                        <!--
+                        <article class="team-card">
+                            <div class="team-card-media">
+                                <div class="team-avatar">
+                                    <span class="team-avatar-initial">H</span>
+                                </div>
+                            </div>
+                            <div class="team-card-body">
+                                <h3 class="team-name">Hamed Sepehrnia</h3>
+                                <p class="team-role">Backend Developer</p>
+                                <p class="team-bio">Passionate about creating robust server-side solutions.</p>
+                            </div>
+                            <div class="team-card-footer">
+                                <div class="team-social">
+                                    <a href="https://github.com/hamedsepehrnia" class="team-social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                                        <span class="team-social-pill">{</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                        -->
+                        
+                        <!-- Sample team card template -->
+                        <!--
+                        <article class="team-card">
+                            <div class="team-card-media">
+                                <div class="team-avatar">
+                                    <span class="team-avatar-initial">S</span>
+                                </div>
+                            </div>
+                            <div class="team-card-body">
+                                <h3 class="team-name">Sepehr Atiqechi</h3>
+                                <p class="team-role">Frontend Developer</p>
+                                <p class="team-bio">Crafting beautiful and intuitive user interfaces.</p>
+                            </div>
+                        </article>
+                        -->
+                    </div>
+                </div>
+                -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <h2 class="section-title">خدمات ما</h2>
+            <div class="services-scroll-container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <rect x="8" y="12" width="48" height="32" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="12" y="16" width="40" height="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="12" y="24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="32" y="24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">طراحی وب‌سایت حرفه‌ای و خلاقانه</h3>
+                        <p class="service-description">سپهرنوا طراحی‌های وب‌سایت مدرن و کاربرپسندی ارائه می‌دهد که به کسب‌وکار شما حضور دیجیتال قوی می‌بخشد. از طراحی UI تا بهینه‌سازی UX، تیم ما وب‌سایت‌های ریسپانسیو، قدرتمند و سئو-فرندلی می‌سازد.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <rect x="12" y="20" width="40" height="32" rx="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <circle cx="24" cy="32" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <circle cx="40" cy="32" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="28" y="44" width="8" height="4" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="6" y="28" width="4" height="8" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="54" y="28" width="4" height="8" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                              <rect x="26" y="12" width="12" height="6" rx="3" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">توسعه ربات تلگرام</h3>
+                        <p class="service-description">سپهرنوا ربات‌های تلگرام هوشمند و حرفه‌ای توسعه می‌دهد که کسب‌وکار شما را خودکار و دیجیتالی می‌کنند. از پاسخ‌های خودکار تا مدیریت کاربران و محتوا، ربات‌های ما کاملاً قابل سفارشی‌سازی هستند.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio-section">
+        <div class="container">
+            <h2 class="section-title">نمونه کارها</h2>
+            <div class="portfolio-grid">
+                <!-- Real portfolio items from database -->
+                <div class="portfolio-item">
+                    <a href="https://arakissayra.com" target="_blank" rel="noopener noreferrer" class="portfolio-link">
+                        <div class="portfolio-item-inner">
+                            <div class="portfolio-image lazy-bg" data-bg="/media/portfolio/arakissayra.jpg"></div>
+                            <div class="portfolio-overlay">
+                                <h3 class="portfolio-title">آراکیسایرا</h3>
+                                <p class="portfolio-description">وب‌سایتی برای یک شرکت فروش مواد شوینده، فقط برای نمایش محصولات.</p>
+                                <div class="portfolio-technologies">
+                                    <span class="portfolio-tech-tag">django</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="https://tahadentalclinic.ir/home" target="_blank" rel="noopener noreferrer" class="portfolio-link">
+                        <div class="portfolio-item-inner">
+                            <div class="portfolio-image lazy-bg" data-bg="/media/portfolio/taha-dental.png"></div>
+                            <div class="portfolio-overlay">
+                                <h3 class="portfolio-title">کلینیک دندانپزشکی طاها</h3>
+                                <p class="portfolio-description">سیستم نوبت‌دهی برای یک کلینیک دندانپزشکی</p>
+                                <div class="portfolio-technologies">
+                                    <span class="portfolio-tech-tag">node js</span>
+                                    <span class="portfolio-tech-tag">react</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="http://pharmaset.ir" target="_blank" rel="noopener noreferrer" class="portfolio-link">
+                        <div class="portfolio-item-inner">
+                            <div class="portfolio-image lazy-bg" data-bg="/media/portfolio/dr-vaezi.png"></div>
+                            <div class="portfolio-overlay">
+                                <h3 class="portfolio-title">داروخانه دکتر واعظی</h3>
+                                <p class="portfolio-description">وب‌سایت فروشگاهی برای فروش محصولات پزشکی</p>
+                                <div class="portfolio-technologies">
+                                    <span class="portfolio-tech-tag">django</span>
+                                    <span class="portfolio-tech-tag">tailwind</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-centered">
+                <h2 class="section-title">تماس با ما</h2>
+                <div class="text-block">
+                    <p>آماده شروع پروژه بعدی خود هستید؟ بیایید با هم چیزی شگفت‌انگیز بسازیم.</p>
+                </div>
+                
+                <div class="contact-creative-grid">
+                    <!-- Main Contact Card - Email -->
+                    <a href="mailto:hamed.sepehrnia85@gmail.com" class="contact-creative-card contact-card-large">
+                        <div class="contact-creative-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8"/>
+                                <rect x="3" y="6" width="18" height="13" rx="2"/>
+                            </svg>
+                        </div>
+                        <div class="contact-creative-content">
+                            <span class="contact-creative-label">ایمیل</span>
+                            <span class="contact-creative-value">hamed.sepehrnia85@gmail.com</span>
+                        </div>
+                        <div class="contact-creative-arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </div>
+                    </a>
+                    
+                    <!-- Phone Card -->
+                    <a href="tel:+989991232006" class="contact-creative-card">
+                        <div class="contact-creative-icon contact-icon-phone">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-creative-content">
+                            <span class="contact-creative-label">تلفن</span>
+                            <span class="contact-creative-value" dir="ltr">+98 999 123 2006</span>
+                        </div>
+                    </a>
+                    
+                    <!-- Telegram Card -->
+                    <a href="https://t.me/SepehrNova" target="_blank" rel="noopener noreferrer" class="contact-creative-card">
+                        <div class="contact-creative-icon contact-icon-telegram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .126 4.073l3.9 1.205a.75.75 0 0 0 .722-.152l4.836-4.326a.25.25 0 0 1 .356.346l-3.727 4.66a.75.75 0 0 0-.053.792l2.598 4.756a2.25 2.25 0 0 0 4.086-.386l4.5-15.75a2.25 2.25 0 0 0-1.822-2.933z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-creative-content">
+                            <span class="contact-creative-label">تلگرام</span>
+                            <span class="contact-creative-value">@SepehrNova</span>
+                        </div>
+                    </a>
+                    
+                    <!-- Instagram Card -->
+                    <a href="https://www.instagram.com/sepehrnova.ir/" target="_blank" rel="noopener noreferrer" class="contact-creative-card">
+                        <div class="contact-creative-icon contact-icon-instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </div>
+                        <div class="contact-creative-content">
+                            <span class="contact-creative-label">اینستاگرام</span>
+                            <span class="contact-creative-value">@sepehrnova.ir</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; ۲۰۲۶ تمامی حقوق محفوظ است برای سپهرنوا.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
